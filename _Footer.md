@@ -1,1 +1,1 @@
--
+GNU General Public License v3.0 (GPL-3) Copyright (c) 3ssarah, punkyoon, simzipark
