@@ -14,10 +14,6 @@
 
 * `$ python3 manage.py runserver`
 
-### 3. Application Setting
-
-* `...`
-
 # Docker Usage Guide
 Using `Docker` makes deployment easier! *(recommended)*
 
