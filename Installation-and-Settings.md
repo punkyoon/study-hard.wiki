@@ -19,3 +19,74 @@ $ cd study-hard
 $ docker-compose up -d
 $ make
 ```
+
+# Settings
+
+## 1. E-mail backend
+
+#### [study-hard/study_hard/settings.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/settings.py#L166-L176)
+
+```python
+...
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_USE_TLS = True
+EMAIL_PORT = 587
+EMAIL_HOST = 'smtp.test.com'    # NEED TO CHANGE!
+
+EMAIL_HOST_USER = 'test@test.com'    # NEED TO CHANGE!
+# USING ENVIRONMENT VARIABLE!
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_PASS')
+SERVER_EMAIL = 'test@test.com'    # NEED TO CHANGE!
+DEFAULT_FROM_MAIL = 'TEST_DEVELOPER'    # NEED TO CHANGE!
+...
+```
+
+and you can set environment variable like this:
+
+    $ export EMAIL_PATH="P@sSw0rD"
+
+## 2. Admin page path
+
+#### [study-hard/study_hard/urls.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/urls.py#L19)
+
+### Before change
+
+```python
+...
+url(r'^admin/', admin.site.urls),
+...
+```
+
+### After change (example)
+
+```python
+...
+url(r'^site_management/', admin.site.urls),
+...
+```
+
+> You can access admin page via `https://(site_url)/site_management`
+
+## 3. Root password
+
+
+
+## 4. Terms and Conditions in register process
+
+#### [study-hard/templates/registration/register.html](https://github.com/punkyoon/study-hard/blob/master/templates/registration/register.html#L94-L103)
+
+```html
+...
+<div class="modal-body" style="height: 250px; overflow-y: auto;">
+  <!-- Need to modify below lines! -->
+  <p>1. Privacy</p>
+  <p>Example</p>
+  <p>2. Safety</p>
+  <p>Example</p>
+  <p>3. Registration and Account Security</p>
+  <p>Example</p>
+  <p>4. Other</p>
+  <p>Example</p>
+</div>
+...
+```
