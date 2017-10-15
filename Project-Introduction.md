@@ -8,7 +8,10 @@ Any group or individual studies can be managed without App-installation.
 
 * Python 3.5+
 * Django 1.11+
-* ...
+* uWSGI
+* Nginx
+* PostgreSQL
+* Docker
 
 ## Features
 
@@ -21,8 +24,17 @@ Any group or individual studies can be managed without App-installation.
 
 ## Third Party Libraries
 
-* [`django`](https://github.com/django/django) 1.11+
-* ...
+Please check [NOTICE](https://github.com/punkyoon/study-hard/blob/master/NOTICE)
+
+* [`django`](https://github.com/django/django)
+* [`django-phonenumber-field`](https://github.com/stefanfoulis/django-phonenumber-field)
+* [`jquery`](https://jquery.org)
+* [`bootstrap`](https://github.com/twbs/bootstrap)
+* [`font-awesome`](http://fontawesome.io)
+* [`pokinator`](https://github.com/punkyoon/pokinator)
+* [`psycopg2`](http://initd.org/psycopg)
+* [`raven`](https://github.com/getsentry/raven-python)
+* [`uwsgi`](https://github.com/unbit/uwsgi)
 
 ## People@Team `ddok-ddok`
 
