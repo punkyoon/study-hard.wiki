@@ -1,4 +1,7 @@
 # Welcome to the Study-Hard wiki!
+
+![logo](https://github.com/punkyoon/study-hard/blob/master/images/logo.png)
+
 Study-hard is a Web-Based Application for managing study program. 
 > People can be grouped into specific topics, subjects, or goals to set up tasks, and manage schedules.
 
