@@ -77,6 +77,7 @@ url(r'^site_management/', admin.site.urls),
 ...
 - POSTGRES_PASSWORD=temporary@P@SSW0rD
 ...
+```
 
 #### [study-hard/study_hard/settings.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/settings.py#L114)
 
