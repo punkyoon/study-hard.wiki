@@ -87,6 +87,7 @@ url(r'^site_management/', admin.site.urls),
   <p>Example</p>
   <p>4. Other</p>
   <p>Example</p>
+  <!-- end -->
 </div>
 ...
 ```
