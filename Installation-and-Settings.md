@@ -20,6 +20,10 @@ $ docker-compose up -d
 $ make
 ```
 
+![docker-compose](https://github.com/punkyoon/study-hard/blob/master/images/docker-compose.gif)
+
+![make](https://github.com/punkyoon/study-hard/blob/master/images/make.gif)
+
 # Settings
 
 ## 1. E-mail backend
