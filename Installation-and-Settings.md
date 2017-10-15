@@ -69,9 +69,24 @@ url(r'^site_management/', admin.site.urls),
 
 ## 3. Root password
 
+## 4. DB user password
 
+#### [study-hard/docker-compose](https://github.com/punkyoon/study-hard/blob/master/docker-compose.yaml#L22)
 
-## 4. Terms and Conditions in register process
+```yaml
+...
+- POSTGRES_PASSWORD=temporary@P@SSW0rD
+...
+
+#### [study-hard/study_hard/settings.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/settings.py#L114)
+
+```python
+...
+'PASSWORD': 'temporary@P@SSW0rD',
+...
+```
+
+## 5. Terms and Conditions in register process
 
 #### [study-hard/templates/registration/register.html](https://github.com/punkyoon/study-hard/blob/master/templates/registration/register.html#L94-L103)
 
