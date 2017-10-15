@@ -1,6 +1,6 @@
 ## Contributing Guide
 
-If you’re looking to contribute to **study-hard**, then please read on-we encourage contributions both large and small, from both novice and seasoned developers.
+If you’re looking to contribute to **study-hard**, then please read on-we encourage contributions both large and small, from both novice and seasoned developers. And our project's python coding conventions follow PEP8. Please keep in mind when contributing.
 
 ### We need your help in the following areas
 
