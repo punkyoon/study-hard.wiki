@@ -6,6 +6,8 @@ Any group or individual studies can be managed without App-installation.
 
 ## Tech Stack
 
+![tech-stack](https://github.com/punkyoon/study-hard/blob/master/images/tech-stack.png)
+
 * Python 3.5+
 * Django 1.11+
 * uWSGI
