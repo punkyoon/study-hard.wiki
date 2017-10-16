@@ -24,6 +24,8 @@ $ make
 
 ## 1. E-mail backend
 
+To find the password, you must complete the email backend setting before deployment. You can set the following things directly.
+
 #### [study-hard/study_hard/settings.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/settings.py#L166-L176)
 
 ```python
@@ -47,6 +49,8 @@ and you can set environment variable like this:
 
 ## 2. Admin page path
 
+Changing the admin page path further enhances security. This is a recommendation, not a requirement.
+
 #### [study-hard/study_hard/urls.py](https://github.com/punkyoon/study-hard/blob/master/study_hard/urls.py#L19)
 
 ### Before change
@@ -69,7 +73,11 @@ url(r'^site_management/', admin.site.urls),
 
 ## 3. Root password
 
+Once the project is successfully deployed, you will see that the root password has been created automatically. The root password can be changed on the admin page.
+
 ## 4. DB user password
+
+Before you deploy, we recommend to change the default DB password.
 
 #### [study-hard/docker-compose](https://github.com/punkyoon/study-hard/blob/master/docker-compose.yaml#L22)
 
@@ -88,6 +96,8 @@ url(r'^site_management/', admin.site.urls),
 ```
 
 ## 5. Terms and Conditions in register process
+
+Before you deploy, we encourage you to revise the Site Membership terms and condition
 
 #### [study-hard/templates/registration/register.html](https://github.com/punkyoon/study-hard/blob/master/templates/registration/register.html#L94-L103)
 
