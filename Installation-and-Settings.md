@@ -97,7 +97,7 @@ Before you deploy, we recommend to change the default DB password.
 
 ## 5. Terms and Conditions in register process
 
-Before you deploy, we encourage you to revise the Site Membership terms and condition
+Before you deploy, we encourage you to revise the Site Membership terms and conditions
 
 #### [study-hard/templates/registration/register.html](https://github.com/punkyoon/study-hard/blob/master/templates/registration/register.html#L94-L103)
 
