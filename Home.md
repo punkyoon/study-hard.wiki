@@ -2,6 +2,8 @@
 
 ![logo](https://github.com/punkyoon/study-hard/blob/master/images/logo.png)
 
+Study-hard is a Web-Based Application for managing study group.
+
 Before `study-hard`, study group manager had to be in charge of whole operation and financial management such as panalty, gurantee etc. Which was unclearly supervised by manager.
 
 The `study-hard` can solve above problems. `study-hard` support recruitment, management and participation of study gorups to deal with problems.
