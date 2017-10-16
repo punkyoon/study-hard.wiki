@@ -75,7 +75,7 @@ url(r'^site_management/', admin.site.urls),
 
 Once the project is successfully deployed, you will see that the root password has been created automatically. The root password can be changed on the admin page.
 
-## 4. DB user password
+## 4. DB password
 
 Before you deploy, we recommend to change the default DB password.
 
