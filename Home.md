@@ -2,10 +2,11 @@
 
 ![logo](https://github.com/punkyoon/study-hard/blob/master/images/logo.png)
 
-Study-hard is a Web-Based Application for managing study program. 
-> People can be grouped into specific topics, subjects, or goals to set up tasks, and manage schedules.
+Study-hard is a Web-Based Application for managing study group.
 
-Any group or individual studies can be managed without App-installation. 
+Before `study-hard`, study group manager had to be in charge of whole operation and financial management such as panalty, gurantee etc. was unclearly supervised by manager.
+
+The `study-hard` can solve above problems. `study-hard` support recruitment, management and participation of study gorups to deal with problems.
 
 ## Tech Stack
 
