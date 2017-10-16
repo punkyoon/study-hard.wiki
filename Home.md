@@ -20,12 +20,22 @@ Any group or individual studies can be managed without App-installation.
 
 ## Features
 
-* Find study in list
-* Make study in specific area, University, gender, etc. 
-* Gather study group
-* Managing groups
-* Automate disribution by using Docker
-* ...
+**1. As a manager**
+
+* Rejecting or approving participation in study group
+* Possible to access applicant’s information (institution, email, gender, etc.)
+* Managing study group members attendance (Late / absent / attendance)
+* Managing study group members penalty (Reasons for penalty / Fill in fine amount)
+* Managing deposit payment
+* Posting Announcements
+
+**2. As a general user**
+
+* Searching study group
+* Asking for permission to join specific study group
+* Checking announcement (a study group that joined)
+* Each member can check other members attendance, payment of penalties and deposit money
+* Can check the total amount of fine in study group
 
 ## Third Party Libraries
 
