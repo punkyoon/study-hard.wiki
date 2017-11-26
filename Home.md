@@ -51,11 +51,3 @@ Please check [NOTICE](https://github.com/punkyoon/study-hard/blob/master/NOTICE)
 * [`psycopg2`](http://initd.org/psycopg)
 * [`raven`](https://github.com/getsentry/raven-python)
 * [`uwsgi`](https://github.com/unbit/uwsgi)
-
-## People@Team `ddok-ddok`
-
-3ssarah(Sarah Lee): ssarha0731@gmail.com
-
-punkyoon(Jiyoon Ha): punkkid001@gmail.com
-
-simzipark(Jihyun Park): bzh0406@naver.com
