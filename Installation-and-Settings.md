@@ -5,7 +5,7 @@ Using `Docker` makes deployment easier! *(recommended)*
 
 ### 1. `Docker` Installation
 
-* [Install Docker on CentOS](https://docs.docker.com/engine/installation/linux/docker-ce/centos/)
+* [Install Docker on Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
 * [Install docker-compose](https://docs.docker.com/compose/install/#install-compose)
 
 ### 2. Executing `study-hard` using docker
