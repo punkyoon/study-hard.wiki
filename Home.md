@@ -8,7 +8,7 @@ Before `study-hard`, study group manager had to be in charge of whole operation 
 
 The `study-hard` can solve above problems. `study-hard` support recruitment, management and participation of study gorups to deal with problems.
 
-## Tech Stack
+## Tech Stack (v1.0.0)
 
 ![tech-stack](https://github.com/punkyoon/study-hard/blob/master/images/tech-stack.png)
 
